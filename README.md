@@ -12,10 +12,8 @@ This project implements a UART as a reusable hardware IP core, designed to commu
 - Configurable clock frequency and baud rate via Verilog parameters
 - Standard 8N1 framing (1 start bit, 8 data bits, no parity, 1 stop bit)
 - Dedicated baud-rate generator per direction
-- Framing-error detection on the receive path
 - Self-checking Verilog testbench with internal loopback verification
 
-## Architecture
 
 
 ## Module Descriptions
@@ -47,7 +45,4 @@ To run:
 3. Run Behavioral Simulation
 4. In the Tcl console, run: `run 6ms`
 
-
-## Tools
-- Verilog (RTL)
-- Xilinx Vivado (simulation)
+![Simulation waveform](waveform.png)
