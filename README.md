@@ -46,3 +46,4 @@ To run:
 4. In the Tcl console, run: `run 6ms`
 
 ![Simulation waveform](waveform.png)
+![Simulation waveform](output.png)
